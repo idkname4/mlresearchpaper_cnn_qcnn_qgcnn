@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "dev_images": 1000,
+  "classes": [
+    "ApplyEyeMakeup",
+    "ApplyLipstick",
+    "Archery",
+    "BabyCrawling",
+    "BalanceBeam"
+  ],
+  "best_val_acc": 0.99
+}
